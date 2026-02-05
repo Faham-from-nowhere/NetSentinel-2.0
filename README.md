@@ -38,7 +38,7 @@ Built for performance and insight, NetSentinel is your smart network co-pilot.
 * **⚔️ Attack Simulation & Digital Twin:** Built-in API to simulate attacks (Port Scans, UDP Floods) safely against your detection engine, perfect for demos and testing.
 * **🍯 Simulated Mitigation API:** Allows "blocking" or "sending to honeypot" attacker IPs via API call, demonstrating response capabilities.
 * **⚡ Real-Time Packet Analysis:** Captures and analyzes network traffic at the packet level using Scapy.
-* **💾 Adaptive Model Persistence:** Trains a custom ML model on *your* network's traffic on the first run and saves it for instant-on protection thereafter.
+* **💾 Adaptive Model Persistence:** Trains a custom ML model on *your* network's traffic on the first run and saves it for instant-on protection thereafter...
 
 ---
 
